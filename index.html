@@ -107,7 +107,31 @@ button:focus-visible,a:focus-visible{outline:3px solid #dd8500;outline-offset:4p
   #container .quiz-progress-label{font-size:13px}
   .question-screen img.question-img{width:180px}
 }
-</style>
+/* ○×解答ボタンを画面下部に固定 */
+.question-screen{
+  padding-bottom:120px;
+}
+
+.question-screen .answer-choices{
+  position:fixed;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:100%;
+  max-width:900px;
+  padding:12px 16px;
+  padding-bottom:calc(12px + env(safe-area-inset-bottom, 0px));
+  background:#ffffff;
+  border-top:1px solid #c8d9e8;
+  box-shadow:0 -4px 12px rgba(0,0,0,0.08);
+  z-index:1000;
+}
+
+.question-screen .answer-choices button{
+  min-height:80px;
+  padding:8px 0;
+  font-size:48px;
+}</style>
 </head>
 <body>
 <header class="site-header">
